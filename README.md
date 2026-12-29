@@ -71,7 +71,9 @@ On a PC at 10 scans per second, the node takes about 0.6 ms of CPU per scan with
 
 ## Limits
 
-- Tested with one lidar (RPLIDAR C1), by running our navigation again over the recordings of one day.
+- Tested with one lidar model, the RPLIDAR C1.
+- On the real robot it has worked very well: the same logic, inside our own navigation, drove it outdoors on two days,
+  over several runs. This node itself has only been run on recordings.
 - It needs a lidar that gives intensities. Without them, nothing is removed.
 - A reflection that is wide or strong is not removed.
 
